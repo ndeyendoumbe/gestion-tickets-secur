@@ -1,0 +1,15 @@
+# Docker volume
+mysql_data/
+
+# Logs
+*.log
+
+# Variables sensibles
+.env
+
+# Vendor (si composer plus tard)
+vendor/
+
+# OS files
+.DS_Store
+Thumbs.db
